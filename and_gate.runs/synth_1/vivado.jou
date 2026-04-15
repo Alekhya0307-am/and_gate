@@ -1,0 +1,25 @@
+#-----------------------------------------------------------
+# Vivado v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 19:35:11 GMT 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Wed Apr 15 13:37:24 2026
+# Process ID         : 1260
+# Current directory  : C:/Users/HP/and_gate/and_gate.runs/synth_1
+# Command line       : vivado.exe -log and_gate.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source and_gate.tcl
+# Log file           : C:/Users/HP/and_gate/and_gate.runs/synth_1/and_gate.vds
+# Journal file       : C:/Users/HP/and_gate/and_gate.runs/synth_1\vivado.jou
+# Running On         : LAPTOP-VOD67BIL
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26200
+# Processor Detail   : AMD Ryzen 5 5600H with Radeon Graphics         
+# CPU Frequency      : 3294 MHz
+# CPU Physical cores : 6
+# CPU Logical cores  : 12
+# Host memory        : 7887 MB
+# Swap memory        : 19411 MB
+# Total Virtual      : 27298 MB
+# Available Virtual  : 781 MB
+#-----------------------------------------------------------
+source and_gate.tcl -notrace
+validate_noc  -part xcve2002-sbva484-1LHP-i-L -no_compile 

@@ -1,0 +1,6 @@
+Time resolution is 1 ps
+a=0 b=0 y=0
+a=0 b=1 y=0
+a=1 b=0 y=0
+a=1 b=1 y=1
+$finish called at time : 40 ns : File "C:/Users/HP/and_gate/and_gate.srcs/sim_1/new/module tb.v" Line 12
